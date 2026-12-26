@@ -22,57 +22,94 @@
 <body>
 <main>
   <h1>Stargazer Cam — Gizlilik Politikası</h1>
-  <p class="meta">Geliştirici: <strong>Caleofin Labs</strong> • İletişim: <a href="mailto:caleofinlabs@gmail.com">caleofinlabs@gmail.com</a> • Son güncelleme: 24 Aralık 2026</p>
+  <p class="meta">Geliştirici: <strong>Caleofin Labs</strong> • İletişim: <a href="mailto:caleofinlabs@gmail.com">caleofinlabs@gmail.com</a> • Son güncelleme: 26 Aralık 2026</p>
 
-  <p>Bu politika, <strong>Stargazer Cam</strong> Android uygulamasının (“Uygulama”) AB Genel Veri Koruma Tüzüğü (<strong>GDPR</strong>), Türkiye 6698 sayılı <strong>KVKK</strong> ve <strong>Google Play Kullanıcı Verileri</strong> politikalarına uygun veri işleme esaslarını açıklar.</p>
+  <p>Bu politika, <strong>Stargazer Cam</strong> Android uygulamasının (“Uygulama”) AB Genel Veri Koruma Tüzüğü (<strong>GDPR</strong>), Türkiye 6698 sayılı <strong>KVKK</strong>, <strong>COPPA</strong> ve <strong>Google Play Kullanıcı Verileri</strong> politikalarına uygun veri işleme esaslarını açıklar.</p>
 
-  <h2>1. Tamamen Yerel Fotoğraf İşleme</h2>
+  <h2>1. Yerel Fotoğraf ve Video İşleme</h2>
   <ul>
-    <li>Kamera görüntüleri, uzun pozlama kareleri, istifleme (stacking) ve Stüdyo düzenlemeleri <strong>yalnızca cihazınız içinde</strong> işlenir.</li>
-    <li>Stargazer Cam kullanıcı hesabı gerektirmez; GPS konumu, rehber, mikrofon, reklam kimliği veya üçüncü taraf izleme çerezi toplamaz.</li>
-    <li>Dışa aktarma yapıldığında fotoğraflar sadece cihazınızın <em>Resimler/StargazerCam</em> klasörüne kaydedilir.</li>
+    <li>Kamera görüntüleri, uzun pozlama dizileri, istifleme (stacking), Star Trails, Time-Lapse ve Stüdyo düzenlemeleri <strong>yalnızca cihazınız içinde</strong> işlenir; sunucularımıza yüklenmez.</li>
+    <li>Stargazer Cam kullanıcı hesabı gerektirmez; GPS konumu, rehber veya mikrofon verisi toplamaz.</li>
+    <li>Dışa aktarılan fotoğraflar cihazınızın <em>Resimler/StargazerCam</em>, videolar ise <em>Movies/StargazerCam</em> klasörüne kaydedilir.</li>
   </ul>
 
-  <h2>2. İzinler</h2>
+  <h2>2. İzinler ve Ön Plan Hizmetleri</h2>
   <ul>
     <li><strong>Kamera (<code>CAMERA</code>):</strong> Önizleme, manuel ayarlar ve astrofotografi çekimi için zorunludur.</li>
-    <li><strong>Bildirimler (<code>POST_NOTIFICATIONS</code>):</strong> Uzun süreli çekim ve istifleme ilerlemesini göstermek için kullanılır.</li>
-    <li><strong>İnternet (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Yalnızca <em>sizin açık onayınızla</em> anonim çökme raporları ve kendi başlattığınız hata bildirimlerini şifreli HTTPS üzerinden iletmek için kullanılır.</li>
+    <li><strong>Bildirimler ve Ön Plan Hizmetleri (<code>POST_NOTIFICATIONS</code>, <code>camera</code>, <code>dataSync</code>):</strong> Uzun pozlama dizilerinin (<em>camera</em>) ve çoklu kare istifleme/video oluşturma işlemlerinin (<em>dataSync</em>) kesintisiz çalışması ile ilerleme bildirimi göstermek için kullanılır.</li>
+    <li><strong>İnternet ve Ağ Durumu (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Google Play Billing satın alım doğrulaması, ücretsiz sürümde Google AdMob reklam/UMP onay akışı, <em>açık onayınızla</em> anonim çökme raporları ve kendi başlattığınız hata bildirimlerini şifreli HTTPS üzerinden iletmek için kullanılır.</li>
     <li>Galeri seçimi için geniş depolama izni (<code>READ_MEDIA_IMAGES</code>) <strong>istenmez</strong>; resmi Android Fotoğraf Seçici kullanılır.</li>
   </ul>
 
-  <h2>3. Otomatik Çökme Raporları (Açık Rıza)</h2>
-  <p>İlk açılışta ve Ayarlar ekranında sunulan <strong>“Otomatik Anonim Çökme Raporları”</strong> seçeneği varsayılan olarak <strong>kapalıdır</strong>. Onay verdiğinizde, uygulama çöktüğünde yalnızca teknik hata kaydı (uygulama sürümü, cihaz modeli, Android sürümü, hata izi ve son uygulama içi teknik adımlar) <code>caleofinlabs@gmail.com</code> adresine HTTPS ile iletilir. Kişisel veri veya fotoğraf gönderilmez.</p>
+  <h2>3. Reklamlar, Reklam Kimliği (AAID) ve Google UMP (TCF v2.2)</h2>
+  <ul>
+    <li>Ücretsiz sürümde <strong>Google AdMob</strong> aracılığıyla İstifleme, Stüdyo, Galeri ve Ayarlar ekranlarında ince uyarlanabilir banner reklamlar ve belirli işlemler (tekli çekim, istifleme, dışa aktarma, indirme, Star Trails/Time-Lapse bitişi) sonrasında bekleme süreli geçiş reklamları (interstitial) gösterilebilir.</li>
+    <li><strong>Canlı kamera vizöründe ve aktif çekim/seri sırasında hiçbir reklam gösterilmez.</strong></li>
+    <li>AdMob SDK’sı, reklam sunumu, sıklık sınırı ve dolandırıcılık önleme amacıyla cihazınızın <strong>Android Reklam Kimliği (AAID)</strong>, yaklaşık IP tabanlı bölge bilgisi ve reklam etkileşim verilerini Google’ın kendi gizlilik politikası kapsamında işleyebilir.</li>
+    <li>AB/AEA ve Birleşik Krallık gibi bölgelerde reklam başlatılmadan önce <strong>Google UMP (IAB TCF v2.2)</strong> onay formu gösterilir. Tercihlerinizi gerekli olduğunda <em>Ayarlar → Reklam Gizlilik Seçenekleri</em> bölümünden istediğiniz zaman güncelleyebilirsiniz.</li>
+    <li><strong>Ömür Boyu Pro</strong> satın alındığında tüm banner ve geçiş reklamları kalıcı olarak kapatılır.</li>
+  </ul>
 
-  <h2>4. Kullanıcı Hata Bildirimleri</h2>
-  <p>Uygulama içindeki <em>Hata Bildir</em> ekranını kullanırsanız, yazdığınız açıklama, isteğe bağlı yanıt e-posta adresiniz, seçtiğiniz en fazla 3 görsel ve isterseniz kamera teknik raporu destek amaçlı olarak doğrudan <code>caleofinlabs@gmail.com</code> adresine gönderilir.</p>
+  <h2>4. Tek Seferlik Satın Alımlar (Google Play Billing)</h2>
+  <p>Tek seferlik <strong>Ömür Boyu Pro</strong> (<code>INAPP</code>) satın alımları tamamen <strong>Google Play</strong> tarafından işlenir. Kredi kartı veya banka bilgileriniz Caleofin Labs ile paylaşılmaz; uygulama yalnızca satın alım sahiplik durumunu ve geri yükleme bilgisini Google Play Billing üzerinden doğrular.</p>
 
-  <h2>5. Haklarınız ve Veri Silme</h2>
-  <p>Yerel önbellek ve bekleyen hata kayıtlarını istediğiniz an <em>Ayarlar → Önbellek ve Hata Loglarını Temizle</em> seçeneğiyle silebilirsiniz. GDPR / KVKK kapsamındaki erişim, düzeltme veya silme talepleriniz için <a href="mailto:caleofinlabs@gmail.com">caleofinlabs@gmail.com</a> adresine yazabilirsiniz.</p>
+  <h2>5. Otomatik Çökme Raporları (Açık Rıza) ve Android Vitals</h2>
+  <p>Google Play’in yerleşik <strong>Android Vitals</strong> hizmeti işletim sistemi düzeyinde anonim çökme/performans verisi sağlayabilir. Uygulama içi <strong>“Otomatik Anonim Çökme Raporları”</strong> seçeneği varsayılan olarak <strong>kapalıdır</strong>. Onay verdiğinizde yalnızca teknik hata kaydı (uygulama sürümü, cihaz modeli, Android sürümü, hata izi ve kişisel veri içermeyen teknik adımlar) HTTPS ile <code>caleofinlabs@gmail.com</code> adresine iletilir. E-posta taşmasını önlemek için sunucu tarafında hata izi üzerinden <strong>5 dakikalık (300 sn) SHA-256 tekilleştirme</strong> uygulanır.</p>
+
+  <h2>6. Kullanıcı Hata Bildirimleri ve Görsel Eki Onayı</h2>
+  <p><em>Ayarlar → Hata Bildir</em> ekranından gönderdiğiniz açıklama, isteğe bağlı yanıt e-posta adresiniz ve (isterseniz) kamera teknik raporu destek amaçlı olarak HTTPS üzerinden <code>caleofinlabs@gmail.com</code> adresine iletilir. Bildirime en fazla 3 ekran görüntüsü/fotoğraf eklediğinizde, özel verilerinizi korumanız için uyarı gösterilir ve görsellerin gönderilmesinden önce <strong>açık GDPR/KVKK onay kutusunu</strong> işaretlemeniz zorunludur.</p>
+
+  <h2>7. Çocukların Gizliliği (COPPA / GDPR-K)</h2>
+  <p>Stargazer Cam 13 yaşın (AEA’da geçerli olduğu yerde 16 yaşın) altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz. Bu yaş grubuna ait bir veri gönderildiğini fark ederseniz silinmesi için bizimle iletişime geçiniz.</p>
+
+  <h2>8. Saklama Süresi, Haklarınız ve Veri Silme</h2>
+  <p>Yerel önbellek ve bekleyen hata kayıtlarını istediğiniz an <em>Ayarlar → Önbellek ve Hata Loglarını Temizle</em> seçeneğiyle silebilirsiniz. Destek e-postaları sorun çözüldükten sonra veya talebiniz üzerine silinir. GDPR / KVKK kapsamındaki erişim, düzeltme, itiraz veya silme talepleriniz için <a href="mailto:caleofinlabs@gmail.com">caleofinlabs@gmail.com</a> adresine yazabilirsiniz.</p>
 
   <hr />
 
   <h1>Stargazer Cam — Privacy Policy (English)</h1>
-  <p class="meta">Developer: <strong>Caleofin Labs</strong> • Contact: <a href="mailto:caleofinlabs@gmail.com">caleofinlabs@gmail.com</a> • Last updated: December 24, 2026</p>
+  <p class="meta">Developer: <strong>Caleofin Labs</strong> • Contact: <a href="mailto:caleofinlabs@gmail.com">caleofinlabs@gmail.com</a> • Last updated: December 26, 2026</p>
 
-  <p>Stargazer Cam processes all camera captures, calibration frames, stacking, and Studio edits <strong>100% locally on your device</strong>. We do not require accounts, do not collect GPS location, contacts, microphone audio, advertising IDs, or third-party analytics.</p>
+  <p>This policy explains how <strong>Stargazer Cam</strong> (developed by <strong>Caleofin Labs</strong>) handles data in compliance with the EU <strong>GDPR</strong>, Turkish <strong>KVKK</strong> (Law No. 6698), <strong>COPPA</strong>, and <strong>Google Play User Data</strong> policies.</p>
 
-  <h2>1. Permissions</h2>
+  <h2>1. On-Device Photo &amp; Video Processing</h2>
   <ul>
-    <li><strong>Camera:</strong> Live viewfinder, manual exposure controls, and astrophotography capture.</li>
-    <li><strong>Notifications:</strong> Progress status during long exposure sequences and stacking jobs.</li>
-    <li><strong>Internet / Network State:</strong> Used strictly over HTTPS for optional opt-in anonymous crash reports and user-initiated bug reports.</li>
+    <li>All camera captures, calibration frames, stacking, Star Trails, Time-Lapse, and Studio edits are processed <strong>100% locally on your device</strong> and are never uploaded to our servers.</li>
+    <li>Stargazer Cam does not require user accounts and does not collect GPS location, contacts, or microphone audio.</li>
+    <li>Exported photos are saved to <em>Pictures/StargazerCam</em> and exported videos to <em>Movies/StargazerCam</em> on your device.</li>
+  </ul>
+
+  <h2>2. Permissions &amp; Foreground Services</h2>
+  <ul>
+    <li><strong>Camera (<code>CAMERA</code>):</strong> Live viewfinder, manual exposure controls, and astrophotography capture.</li>
+    <li><strong>Notifications &amp; Foreground Services (<code>POST_NOTIFICATIONS</code>, <code>camera</code>, <code>dataSync</code>):</strong> Keeps long-exposure series (<em>camera</em>) and multi-frame stacking/video encoding (<em>dataSync</em>) running reliably with live progress updates.</li>
+    <li><strong>Internet / Network State:</strong> Used over HTTPS for Google Play Billing verification, free-tier Google AdMob/UMP consent flows, optional opt-in crash reports, and user-initiated bug reports.</li>
     <li><strong>No broad gallery access:</strong> Photo imports and bug report attachments use the permission-free Android System Photo Picker (<code>READ_MEDIA_IMAGES</code> is not requested).</li>
   </ul>
 
-  <h2>2. Optional Automatic Crash Reports (GDPR Opt-In)</h2>
-  <p>Anonymous crash reporting is <strong>disabled by default</strong> until you explicitly opt in on first launch or in Settings. When enabled, only technical crash diagnostics (app version, device model, Android SDK, stack trace, and PII-free technical breadcrumbs) are sent over HTTPS to <code>caleofinlabs@gmail.com</code>. No photos or personal identifiers are included. You can revoke consent at any time in Settings.</p>
+  <h2>3. Advertising, Advertising ID (AAID) &amp; Google UMP (TCF v2.2)</h2>
+  <ul>
+    <li>The free version displays slim anchored adaptive banners via <strong>Google AdMob</strong> on the Stacking, Studio, Gallery, and Settings screens, plus cooldown-limited interstitial ads after completed actions (single shot, stacking, export, download, or Star Trails/Time-Lapse completion).</li>
+    <li><strong>No ads ever appear on the live camera viewfinder or during active captures/series.</strong></li>
+    <li>Google AdMob may process your device’s <strong>Android Advertising ID (AAID)</strong>, coarse IP-derived region, and ad interaction diagnostics under Google’s privacy policy for ad delivery, frequency capping, and fraud prevention.</li>
+    <li>In EEA/UK and applicable regions, the <strong>Google UMP (IAB TCF v2.2)</strong> consent dialog runs before ads are requested. You can revisit your choices anytime via <em>Settings → Ad Privacy Options</em> when required.</li>
+    <li>Purchasing <strong>Lifetime Pro</strong> permanently disables all banner and interstitial ads.</li>
+  </ul>
 
-  <h2>3. User-Submitted Bug Reports</h2>
-  <p>When you submit a report from <em>Settings → Report a Bug</em>, your message, optional reply email, up to 3 selected images, and (if toggled on) camera capability diagnostics are transmitted over HTTPS exclusively to <code>caleofinlabs@gmail.com</code> to diagnose and fix issues.</p>
+  <h2>4. One-Time Purchases (Google Play Billing)</h2>
+  <p>The one-time <strong>Lifetime Pro</strong> unlock (<code>INAPP</code>) is processed exclusively by <strong>Google Play</strong>. Caleofin Labs never receives your payment card or banking details; the app only verifies entitlement status and purchase restoration through Google Play Billing.</p>
 
-  <h2>4. Retention, Deletion &amp; Rights</h2>
-  <p>Clear local logs and caches anytime via <em>Settings → Clear Cache &amp; Error Logs</em>. Support emails are deleted upon request or once resolved. For GDPR/KVKK data requests, contact <a href="mailto:caleofinlabs@gmail.com">caleofinlabs@gmail.com</a>.</p>
+  <h2>5. Optional Crash Reports (GDPR Opt-In) &amp; Android Vitals</h2>
+  <p>Platform-level anonymized crash/ANR diagnostics may be provided by <strong>Google Play Android Vitals</strong>. In-app automatic anonymous crash reporting is <strong>disabled by default</strong> until you opt in on first launch or in Settings. When enabled, only technical crash diagnostics (app version, device model, Android SDK, stack trace, and PII-free breadcrumbs) are sent over HTTPS to <code>caleofinlabs@gmail.com</code>, protected by <strong>5-minute (300s) SHA-256 deduplication</strong> in the relay cache.</p>
+
+  <h2>6. User-Submitted Bug Reports &amp; Image Consent</h2>
+  <p>When you submit a report from <em>Settings → Report a Bug</em>, your description, optional reply email, and optional camera capability diagnostics are sent over HTTPS to <code>caleofinlabs@gmail.com</code>. Attaching up to 3 images requires checking an <strong>explicit GDPR/KVKK consent checkbox</strong> after a clear warning not to submit private or sensitive personal imagery.</p>
+
+  <h2>7. Children’s Privacy (COPPA / GDPR-K)</h2>
+  <p>Stargazer Cam is not directed at children under 13 (or 16 in the EEA where applicable), and we do not knowingly collect personal data from children. Contact us if you believe a child submitted personal information so we can promptly delete it.</p>
+
+  <h2>8. Retention, Deletion &amp; Rights</h2>
+  <p>Clear local logs and caches anytime via <em>Settings → Clear Cache &amp; Error Logs</em>. Support emails are deleted upon request or once resolved. For GDPR/KVKK access, correction, objection, or deletion requests, contact <a href="mailto:caleofinlabs@gmail.com">caleofinlabs@gmail.com</a>.</p>
 </main>
 </body>
 </html>
